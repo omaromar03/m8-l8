@@ -1,8 +1,8 @@
 # Setup Notes
 
-Record any setup issues (and their resolutions) here as you encounter them.
-This file is for your own troubleshooting record and for the SI/TA team to
-reference if they need to help debug.
+For this lab, I used the provided Weaviate container from Module 8.  
+I verified that Weaviate was running with:
 
-## Issue 1
-_(none yet)_
+```bash
+docker ps
+curl http://localhost:8080/v1/.well-known/ready
